@@ -57,9 +57,8 @@ Com a venv ativa:
 ```
 pip install -r requirements.txt
 ```
-> Sempre que abrir um terminal novo para trabalhar no projeto, repita este passo.
 
-## 7. Iniciar o servidor
+## 5. Iniciar o servidor
 
 ```
 python manage.py runserver
@@ -69,7 +68,7 @@ Abra no navegador: <http://127.0.0.1:8000/>
 
 Para parar o servidor, pressione `Ctrl+C` no terminal.
 
-## 8. Fazer login
+## 6. Fazer login
 
 
 | Usuário       | Perfil      | Senha           |
